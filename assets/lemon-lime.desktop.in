@@ -18,6 +18,6 @@ Keywords[ja]=OI;Qt;評価;
 Categories=Utility;Education;Competition;
 Terminal=false
 Path=/usr/bin
-Exec=lemon
+Exec=lemonlime
 Icon=lemon-lime
 MimeType=application/x-lemon-contest;

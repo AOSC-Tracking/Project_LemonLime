@@ -285,6 +285,9 @@ else()
     add_dependencies(lemon watcher_unix)
 endif()
 
+# Rename output filename to lemonlime
+set_target_properties(lemon PROPERTIES OUTPUT_NAME "lemonlime")
+
 target_include_directories(lemon PUBLIC ${CMAKE_SOURCE_DIR}/src)
 
 if(WIN32 AND ENABLE_XLS_EXPORT)
